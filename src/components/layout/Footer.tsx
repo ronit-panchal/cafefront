@@ -44,14 +44,14 @@ export function Footer() {
                   <Send className="h-4 w-4 text-accent" />
                   <span>{contactDetails.email}</span>
                 </div>
-                <div className="flex gap-3 pt-2">
+                <div className="flex flex-wrap gap-3 pt-2">
                   {socialLinks.map((item) => (
                     <a
                       key={item.label}
                       href={item.href}
                       target="_blank"
                       rel="noreferrer"
-                      className="rounded-full border border-white/10 px-4 py-2 text-xs uppercase tracking-[0.25em] transition hover:border-accent/50 hover:text-accentSoft"
+                      className="rounded-full border border-white/10 px-3 py-2 text-[11px] uppercase tracking-[0.2em] transition hover:border-accent/50 hover:text-accentSoft sm:px-4 sm:text-xs sm:tracking-[0.25em]"
                     >
                       {item.label}
                     </a>

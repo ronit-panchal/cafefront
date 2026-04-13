@@ -16,13 +16,15 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
         const isOpen = index === openIndex;
 
         return (
-          <div key={item.question} className="glass-panel overflow-hidden px-5 py-4">
+          <div key={item.question} className="glass-panel overflow-hidden px-4 py-4 sm:px-5">
             <button
               type="button"
               onClick={() => setOpenIndex(isOpen ? -1 : index)}
               className="flex w-full items-center justify-between gap-4 text-left"
             >
-              <span className="text-lg font-semibold text-ink">{item.question}</span>
+              <span className="pr-3 text-base font-semibold leading-7 text-ink sm:text-lg">
+                {item.question}
+              </span>
               <motion.span animate={{ rotate: isOpen ? 180 : 0 }}>
                 <ChevronDown className="h-5 w-5 text-accent" />
               </motion.span>
